@@ -1,0 +1,75 @@
+{
+  "test1": {
+    "h0": "share of 6-hour blocks with a stop condition is the same in all four parts of the day",
+    "test": "chi-square",
+    "n_blocks": 2387,
+    "share_with_stop_pct": {
+      "night 00-06": 10.1,
+      "morning 06-12": 10.4,
+      "afternoon 12-18": 0.8,
+      "evening 18-24": 6.0
+    },
+    "chi2": 56.03,
+    "dof": 3,
+    "p_value": 4.140979775971323e-12,
+    "decision": "H0 rejected"
+  },
+  "test2": {
+    "h0": "share of nights with a stop condition is the same after warning evenings and after other evenings",
+    "test": "chi-square (2x2, Yates correction)",
+    "n_evenings": 573,
+    "warning_evenings": 43,
+    "share_with_stop_pct": {
+      "warning evening": 34.9,
+      "other evening": 15.7
+    },
+    "stop_nights_total": 98,
+    "stop_nights_caught_pct": 15.3,
+    "chi2": 9.06,
+    "dof": 1,
+    "p_value": 0.0026196573040872017,
+    "decision": "H0 rejected"
+  },
+  "test3": {
+    "h0": "stop episodes that start in the evening and after midnight have the same mean length",
+    "test": "Welch t-test",
+    "n_evening": 37,
+    "n_night": 47,
+    "mean_hours_evening": 4.93,
+    "mean_hours_night": 3.02,
+    "median_hours_evening": 5.0,
+    "median_hours_night": 2.0,
+    "t": 2.67,
+    "p_value": 0.009632550748010175,
+    "decision": "H0 rejected",
+    "mann_whitney_p_value": 0.020287349256181336
+  },
+  "numbers": {
+    "rows_raw": 92568,
+    "rows_clean": 86539,
+    "columns_clean": 21,
+    "stop_hours_total": 400.5,
+    "stop_share_in_cold_season_pct": 94.6,
+    "stop_share_18_to_06_pct": 66.5,
+    "stop_days_by_winter": {
+      "2021/22": 23,
+      "2022/23": 27,
+      "2023/24": 22,
+      "2024/25": 28,
+      "2025/26": 20
+    },
+    "stop_hours_by_winter": {
+      "2021/22": 68.0,
+      "2022/23": 91.0,
+      "2023/24": 62.5,
+      "2024/25": 98.0,
+      "2025/26": 59.5
+    },
+    "cold_hours_below_cat1": 988.5,
+    "cold_below_cat1_with_stop_pct": 38.3,
+    "episodes": 137,
+    "episode_median_hours": 2.0,
+    "episode_3h_or_longer_pct": 38.7,
+    "episode_longest_hours": 13.0
+  }
+}
